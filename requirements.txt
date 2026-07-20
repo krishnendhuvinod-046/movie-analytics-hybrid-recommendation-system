@@ -1,0 +1,14 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+nltk
+streamlit
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+nltk
+streamlit
