@@ -42,19 +42,19 @@ With the rapid growth of online movie streaming platforms, users often struggle 
 
 
 
-- *\*Programming Language:\*\* Python
+- Programming Language: Python
 
-\- \*\*Development Environment:\*\* Google Colab
+- Development Environment: Google Colab
 
-\- \*\*Libraries:\*\* Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, NLTK
+- Libraries: Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, NLTK
 
-\- \*\*Machine Learning:\*\* TF-IDF Vectorization, Cosine Similarity, K-Means Clustering, PCA
+- Machine Learning: TF-IDF Vectorization, Cosine Similarity, K-Means Clustering, PCA
 
-\- \*\*Model Serialization:\*\* Pickle
+- Model Serialization: Pickle
 
-\- \*\*Future Deployment:\*\* Streamlit
+- Future Deployment: Streamlit
 
-\- \*\*Version Control:\*\* Git \& GitHub
+- Version Control: Git \& GitHub
 
 
 
@@ -96,17 +96,15 @@ With the rapid growth of online movie streaming platforms, users often struggle 
 
 7. Content-Based Movie Recommendation
 
-8 Genre-Based Recommendation
+8. Movie Clustering using K-Means
 
-9. Movie Clustering using K-Means
+9. Cluster Evaluation using Silhouette Score
 
-10. Cluster Evaluation using Silhouette Score
+10. PCA Visualization
 
-11. PCA Visualization
+11. Model Export using Pickle
 
-12. Model Export using Pickle
-
-13. Streamlit Web Application Deployment
+12. Streamlit Web Application Deployment
 
 
 
@@ -115,8 +113,6 @@ With the rapid growth of online movie streaming platforms, users often struggle 
 
 
 -  Recommends similar movies based on movie content.
-
--  Provides genre-based movie recommendations.
 
 -  Performs Exploratory Data Analysis (EDA) to understand movie trends.
 
@@ -142,7 +138,7 @@ With the rapid growth of online movie streaming platforms, users often struggle 
 
 
 
-- Successfully developed a content-based movie recommendation system using TF-IDF Vectorization and          Cosine Similarity.
+- Successfully developed a content-based movie recommendation system using TF-IDF Vectorization and Cosine Similarity.
 
 - Grouped similar movies into meaningful clusters using K-Means Clustering.
 
