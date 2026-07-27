@@ -488,6 +488,10 @@ Movie-Analytics-Recommendation-System/
 
 \- Deploy the application on Streamlit Cloud for public access.
 
+## Project Screenshot
+
+![Movie Recommendation System](images/movie recommendation.png)
+
 
 
 \## Author
