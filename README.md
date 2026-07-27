@@ -62,19 +62,19 @@ With the rapid growth of online movie streaming platforms, users often struggle 
 
 
 
-\- \*\*Dataset Name:\*\* TMDB 5000 Movie Dataset
+- Dataset Name: TMDB 5000 Movie Dataset
 
-\- \*\*Source:\*\* Kaggle
+- Source: Kaggle
 
-\- \*\*Dataset Files:\*\*
+- Dataset Files:
 
 &#x20; - tmdb\_5000\_movies.csv
 
 &#x20; - tmdb\_5000\_credits.csv
 
-\- \*\*Total Movies:\*\* Approximately 4,800
+- Total Movies: Approximately 4,800
 
-\- \*\*Dataset Type:\*\* Movie Metadata
+- Dataset Type: Movie Metadata
 
 
 
